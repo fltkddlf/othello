@@ -23,7 +23,7 @@ You can open `index.html` directly in a browser without any installation or buil
    ```bash
    git clone https://github.com/fltkddlf/othello.git
    ```
-2. Open `index.html` in a web browser.
+2. Open `othello.html` in a web browser.
 
 ## How to Play
 
