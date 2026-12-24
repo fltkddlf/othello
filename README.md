@@ -21,7 +21,7 @@ You can open `index.html` directly in a browser without any installation or buil
 
 1. Clone the repository or download the files.
    ```bash
-   git clone [https://github.com/](https://github.com/)<username>/<repo-name>.git
+   git clone https://github.com/fltkddlf/othello.git
    ```
 2. Open `index.html` in a web browser.
 
