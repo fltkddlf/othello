@@ -3,6 +3,8 @@
 A two-player Othello (Reversi) web game built as a single HTML, CSS, and JavaScript file.  
 You can open `index.html` directly in a browser without any installation or build step.
 
+> Built with the help of **Gemini** (Google's AI).
+
 ## Features
 
 - **Local Two-Player Mode**: Black and white alternate moves on one screen, with legal move validation, disc flipping, and automatic pass handling when no moves are available.
